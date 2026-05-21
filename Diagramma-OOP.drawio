@@ -1,0 +1,436 @@
+<mxfile host="Electron" agent="GitHub Copilot" pages="5">
+  <diagram id="overview" name="LibraryApplication">
+    <mxGraphModel dx="2828" dy="1682" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#111827;" value="LibraryApplication" vertex="1">
+          <mxGeometry height="40" width="700" x="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=19;fontColor=#4B5563;" value="LibraryService\nBookRepository\nUserRepository\nLoanRepository\nFileLibraryStorage\nCatalogComponent" vertex="1">
+          <mxGeometry height="24" width="650" x="40" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="uiLayer" parent="1" style="swimlane;html=1;rounded=1;container=1;collapsible=0;startSize=34;fillColor=#F8FAFC;strokeColor=#CBD5E1;swimlaneFillColor=#F8FAFC;fontStyle=1;fontSize=15;fontColor=#0F172A;" value="LibraryApplication" vertex="1">
+          <mxGeometry height="120" width="1840" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="uiApp" parent="uiLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;fontSize=17;fontStyle=1;shadow=1;" value="LibraryApplication" vertex="1">
+          <mxGeometry height="56" width="220" x="40" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="uiNote" parent="uiLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;fontSize=18;fontColor=#1D4ED8;" value="main(String[] args)\nScanner" vertex="1">
+          <mxGeometry height="56" width="320" x="290" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="serviceLayer" parent="1" style="swimlane;html=1;rounded=1;container=1;collapsible=0;startSize=34;fillColor=light-dark(#FFFBEB,#191608);strokeColor=#F59E0B;swimlaneFillColor=#FFFBEB;fontStyle=1;fontSize=15;fontColor=#7C2D12;" value="LibraryService" vertex="1">
+          <mxGeometry height="240" width="1840" x="40" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="serviceBox" parent="serviceLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=15;fontStyle=1;shadow=1;" value="LibraryService" vertex="1">
+          <mxGeometry height="56" width="220" x="40" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="factoryBox" parent="serviceLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDE68A;strokeColor=#CA8A04;fontSize=20;" value="LibraryFactory" vertex="1">
+          <mxGeometry height="56" width="230" x="300" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="strategyBox" parent="serviceLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDE68A;strokeColor=#CA8A04;fontSize=15;" value="BookSearchStrategy\nBookSortStrategy" vertex="1">
+          <mxGeometry height="66" width="270" x="310" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="exceptionBox" parent="serviceLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#EF4444;fontSize=18;fontColor=#7F1D1D;" value="LibraryException\nValidationException\nBusinessRuleException\nNotFoundException" vertex="1">
+          <mxGeometry height="187" width="740" x="600" y="33" as="geometry" />
+        </mxCell>
+        <mxCell id="serviceNote" parent="serviceLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#FDBA74;fontSize=20;fontColor=#9A3412;" value="loadState()\nsaveState()" vertex="1">
+          <mxGeometry height="142" width="440" x="1350" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="repoLayer" parent="1" style="swimlane;html=1;rounded=1;container=1;collapsible=0;startSize=34;fillColor=#ECFDF5;strokeColor=#10B981;swimlaneFillColor=#ECFDF5;fontStyle=1;fontSize=15;fontColor=#064E3B;" value="BookRepository\nUserRepository\nLoanRepository" vertex="1">
+          <mxGeometry height="180" width="1840" x="40" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="bookRepo" parent="repoLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#10B981;fontSize=21;" value="BookRepository" vertex="1">
+          <mxGeometry height="56" width="200" x="40" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="userRepo" parent="repoLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#10B981;fontSize=19;" value="UserRepository" vertex="1">
+          <mxGeometry height="56" width="200" x="260" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="loanRepo" parent="repoLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#10B981;fontSize=20;" value="LoanRepository" vertex="1">
+          <mxGeometry height="58" width="230" x="470" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="repoNote" parent="repoLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#6EE7B7;fontSize=21;fontColor=#065F46;" value="replaceAll()" vertex="1">
+          <mxGeometry height="88" width="350" x="710" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="persistenceLayer" parent="1" style="swimlane;html=1;rounded=1;container=1;collapsible=0;startSize=34;fillColor=#EEF2FF;strokeColor=#6366F1;swimlaneFillColor=#EEF2FF;fontStyle=1;fontSize=15;fontColor=#312E81;" value="FileLibraryStorage" vertex="1">
+          <mxGeometry height="310" width="1880" x="20" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="storageBox" parent="persistenceLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#4F46E5;fontSize=22;fontStyle=1;shadow=1;" value="FileLibraryStorage\nsaveBooks()\nloadBooks()" vertex="1">
+          <mxGeometry height="184" width="620" x="40" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="filesBox" parent="persistenceLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#818CF8;fontSize=21;" value="books.txt\nusers.txt\nloans.txt" vertex="1">
+          <mxGeometry height="176" width="370" x="910" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="persistNote" parent="persistenceLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#A5B4FC;fontSize=20;fontColor=#4338CA;" value="Base64\njoin()\nsplit()" vertex="1">
+          <mxGeometry height="138" width="340" x="1440" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="domainLayer" parent="1" style="swimlane;html=1;rounded=1;container=1;collapsible=0;startSize=34;fillColor=#FFF1F2;strokeColor=#F43F5E;swimlaneFillColor=#FFF1F2;fontStyle=1;fontSize=15;fontColor=#881337;" value="CatalogComponent" vertex="1">
+          <mxGeometry height="240" width="1880" x="30" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="entityBox" parent="domainLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=21;fontStyle=1;shadow=1;" value="Book\nUser\nLoan\nLoanStatus" vertex="1">
+          <mxGeometry height="127.5" width="340" x="40" y="72.5" as="geometry" />
+        </mxCell>
+        <mxCell id="compositeBox" parent="domainLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=18;" value="CatalogComponent\nCatalogCategory\nCatalogBook" vertex="1">
+          <mxGeometry height="136" width="440" x="430" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="iteratorBox" parent="domainLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=25;" value="CatalogIterator" vertex="1">
+          <mxGeometry height="152" width="430" x="910" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="domainNote" parent="domainLayer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#FDA4AF;fontSize=18;fontColor=#9F1239;" value="Oggetti di stato semplici usati in tutta l&#39;app" vertex="1">
+          <mxGeometry height="62" width="390" x="1350" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="uiApp" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="serviceBox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="serviceBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="bookRepo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="serviceBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="userRepo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="serviceBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="loanRepo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="serviceBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="factoryBox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="serviceBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="strategyBox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="serviceBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="storageBox">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="370" />
+              <mxPoint x="20" y="720" />
+              <mxPoint x="230" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="storageBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="filesBox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="serviceBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="compositeBox">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="10" y="356" />
+              <mxPoint x="10" y="970" />
+              <mxPoint x="10" y="1120" />
+              <mxPoint x="655" y="1120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="compositeBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="iteratorBox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="serviceBox" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;dashed=1;" target="exceptionBox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="lifecycle" name="LibraryService">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#111827;" value="LibraryService" vertex="1">
+          <mxGeometry height="40" width="560" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;fontColor=#4B5563;" value="loadState()\nloadBooks()\nloadUsers()\nloadLoans()" vertex="1">
+          <mxGeometry height="24" width="560" x="40" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="step1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;fontSize=14;fontStyle=1;shadow=1;" value="LibraryApplication" vertex="1">
+          <mxGeometry height="72" width="260" x="80" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="step2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=14;fontStyle=1;shadow=1;" value="loadState()" vertex="1">
+          <mxGeometry height="72" width="240" x="390" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="step3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#4F46E5;fontSize=14;fontStyle=1;shadow=1;" value="loadBooks()\nloadUsers()\nloadLoans()" vertex="1">
+          <mxGeometry height="72" width="280" x="670" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="step4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#10B981;fontSize=14;fontStyle=1;shadow=1;" value="replaceAll()" vertex="1">
+          <mxGeometry height="72" width="280" x="990" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="step5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=14;fontStyle=1;shadow=1;" value="createCategory()\ncreateBookNode()" vertex="1">
+          <mxGeometry height="72" width="240" x="1300" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="runtime" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#FDBA74;fontSize=14;fontStyle=1;shadow=1;" value="addBook()\nregisterUser()\nborrowBook()\nreturnBook()" vertex="1">
+          <mxGeometry height="86" width="420" x="220" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="persist" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#6366F1;fontSize=14;fontStyle=1;shadow=1;" value="saveBooks()\nsaveUsers()\nsaveLoans()" vertex="1">
+          <mxGeometry height="86" width="300" x="740" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="files" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#818CF8;fontSize=14;fontStyle=1;shadow=1;" value="books.txt\nusers.txt\nloans.txt" vertex="1">
+          <mxGeometry height="86" width="220" x="1090" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="exit" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#EF4444;fontSize=14;fontStyle=1;shadow=1;" value="saveState()" vertex="1">
+          <mxGeometry height="86" width="220" x="1350" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=12;fontColor=#334155;" value="saveBooks()\nsaveUsers()\nsaveLoans()" vertex="1">
+          <mxGeometry height="56" width="720" x="80" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=12;fontColor=#334155;" value="Base64\nencode()/decode()" vertex="1">
+          <mxGeometry height="56" width="720" x="840" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="step1" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="step2" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="step3" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="step4" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="step5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="runtime" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="persist">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="persist" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="files">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="exit" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;dashed=1;" target="files">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="usecases" name="Casi d&#39;uso in sintesi">
+    <mxGraphModel dx="1983" dy="921" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#111827;" value="Casi d&#39;uso in sintesi" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;fontColor=#4B5563;" value="Vista macro di come i comandi della console attraversano servizio, repository, storage e oggetti di dominio" vertex="1">
+          <mxGeometry height="24" width="1040" x="40" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;fontSize=16;fontStyle=1;shadow=1;" value="UI / Console\nLibraryApplication" vertex="1">
+          <mxGeometry height="96" width="250" x="80" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="service" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=18;fontStyle=1;shadow=1;" value="LibraryService\nCoordina tutti i casi d&#39;uso" vertex="1">
+          <mxGeometry height="150" width="320" x="670" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="repoGroup" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#10B981;fontSize=15;fontStyle=1;shadow=1;" value="Repository\nBook / User / Loan" vertex="1">
+          <mxGeometry height="110" width="260" x="1250" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="storageGroup" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#4F46E5;fontSize=14;fontStyle=1;shadow=1;" value="FileLibraryStorage\nbooks.txt | users.txt | loans.txt" vertex="1">
+          <mxGeometry height="110" width="260" x="1250" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="domainGroup" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=14;fontStyle=1;shadow=1;" value="Modello di dominio\nBook, User, Loan, albero del catalogo" vertex="1">
+          <mxGeometry height="110" width="260" x="1250" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="useBook" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#FDBA74;fontSize=13;shadow=1;" value="Aggiungi libro\nvalida ISBN\ncrea nodo\npersisti" vertex="1">
+          <mxGeometry height="110" width="210" x="50" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="useUser" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#FDBA74;fontSize=13;shadow=1;" value="Registra utente\ncrea utente\npersisti" vertex="1">
+          <mxGeometry height="110" width="210" x="270" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="useLoan" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#FDBA74;fontSize=13;shadow=1;" value="Presta / restituisci\ncontrolla regole\naggiorna prestito\npersisti" vertex="1">
+          <mxGeometry height="110" width="210" x="490" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="useSearch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#FDBA74;fontSize=13;shadow=1;" value="Cerca / ordina\nquery basate su strategia" vertex="1">
+          <mxGeometry height="110" width="210" x="710" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="useCatalog" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#FDBA74;fontSize=13;shadow=1;" value="Navigazione catalogo\nattraversamento con Iterator" vertex="1">
+          <mxGeometry height="110" width="210" x="930" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="u1" edge="1" parent="1" source="ui" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="service">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u2" edge="1" parent="1" source="service" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="repoGroup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u3" edge="1" parent="1" source="service" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="storageGroup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u4" edge="1" parent="1" source="service" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;dashed=1;" target="domainGroup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u5" edge="1" parent="1" source="ui" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="useBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u6" edge="1" parent="1" source="ui" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="useUser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u7" edge="1" parent="1" source="ui" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="useLoan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u8" edge="1" parent="1" source="ui" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;entryX=0.093;entryY=-0.019;entryDx=0;entryDy=0;entryPerimeter=0;" target="useSearch">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u9" edge="1" parent="1" source="ui" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="useCatalog">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="domain" name="Dominio e pattern">
+    <mxGraphModel dx="2355" dy="1094" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#111827;" value="Dominio e pattern" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;fontColor=#4B5563;" value="Vista macro del modello di dominio e dei pattern di progetto usati" vertex="1">
+          <mxGeometry height="24" width="800" x="40" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="factory" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDE68A;strokeColor=#CA8A04;fontSize=16;fontStyle=1;shadow=1;" value="LibraryFactory" vertex="1">
+          <mxGeometry height="80" width="250" x="140" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="book" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;fontSize=15;fontStyle=1;shadow=1;" value="Book" vertex="1">
+          <mxGeometry height="70" width="180" x="460" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;fontSize=15;fontStyle=1;shadow=1;" value="User" vertex="1">
+          <mxGeometry height="70" width="180" x="460" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="loan" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;fontSize=15;fontStyle=1;shadow=1;" value="Loan" vertex="1">
+          <mxGeometry height="70" width="180" x="460" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="status" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;fontSize=15;fontStyle=1;shadow=1;" value="LoanStatus" vertex="1">
+          <mxGeometry height="70" width="180" x="460" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogRoot" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=18;fontStyle=1;shadow=1;" value="CatalogCategory\nLibrary" vertex="1">
+          <mxGeometry height="110" width="250" x="860" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogChild1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=15;fontStyle=1;shadow=1;" value="CatalogCategory\nSoftware" vertex="1">
+          <mxGeometry height="80" width="190" x="760" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogChild2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=15;fontStyle=1;shadow=1;" value="CatalogCategory\nFiction" vertex="1">
+          <mxGeometry height="80" width="190" x="1030" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogBook1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#FB7185;fontSize=13;shadow=1;" value="CatalogBook\nBook node" vertex="1">
+          <mxGeometry height="70" width="170" x="720" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogBook2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#FB7185;fontSize=13;shadow=1;" value="CatalogBook\nBook node" vertex="1">
+          <mxGeometry height="70" width="170" x="930" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogBook3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#FB7185;fontSize=13;shadow=1;" value="CatalogBook\nBook node" vertex="1">
+          <mxGeometry height="70" width="170" x="1140" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="iterator" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=15;fontStyle=1;shadow=1;" value="CatalogIterator\nAttraversamento in profondità" vertex="1">
+          <mxGeometry height="90" width="240" x="1460" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="strategy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=15;fontStyle=1;shadow=1;" value="BookSearchStrategy\nBookSortStrategy" vertex="1">
+          <mxGeometry height="90" width="240" x="1460" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" edge="1" parent="1" source="factory" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" edge="1" parent="1" source="factory" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" edge="1" parent="1" source="factory" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="loan">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d4" edge="1" parent="1" source="factory" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="status">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d5" edge="1" parent="1" source="catalogRoot" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="catalogChild1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" edge="1" parent="1" source="catalogRoot" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="catalogChild2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d7" edge="1" parent="1" source="catalogChild1" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="catalogBook1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d8" edge="1" parent="1" source="catalogChild1" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="catalogBook2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d9" edge="1" parent="1" source="catalogChild2" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="catalogBook3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d10" edge="1" parent="1" source="iterator" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;dashed=1;" target="catalogRoot">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d11" edge="1" parent="1" source="strategy" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;dashed=1;" target="book">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1800" y="380" />
+              <mxPoint x="1800" y="80" />
+              <mxPoint x="1200" y="80" />
+              <mxPoint x="550" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="persistence" name="Contratto di persistenza">
+    <mxGraphModel dx="1664" dy="989" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#111827;" value="Contratto di persistenza" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;fontColor=#4B5563;" value="Cosa viene salvato, come viene serializzato e come il servizio mantiene i file sincronizzati" vertex="1">
+          <mxGeometry height="24" width="980" x="40" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="service" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=18;fontStyle=1;shadow=1;" value="LibraryService" vertex="1">
+          <mxGeometry height="110" width="220" x="80" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="storage" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#4F46E5;fontSize=16;fontStyle=1;shadow=1;" value="FileLibraryStorage" vertex="1">
+          <mxGeometry height="110" width="240" x="420" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="books" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;fontSize=14;shadow=1;" value="books.txt\nRighe dei libri\nBase64 | delimitate da pipe" vertex="1">
+          <mxGeometry height="110" width="240" x="760" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#10B981;fontSize=14;shadow=1;" value="users.txt\nRighe degli utenti\nBase64 | delimitate da pipe" vertex="1">
+          <mxGeometry height="110" width="240" x="760" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="loans" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#FB7185;fontSize=14;shadow=1;" value="loans.txt\nRighe dei prestiti\nBase64 | delimitate da pipe" vertex="1">
+          <mxGeometry height="110" width="240" x="760" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="notes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontSize=14;shadow=1;" value="Caricato all&#39;avvio\nSalvato dopo le modifiche\nSalvato di nuovo in uscita" vertex="1">
+          <mxGeometry height="140" width="260" x="1120" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" edge="1" parent="1" source="service" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="storage">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" edge="1" parent="1" source="storage" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" edge="1" parent="1" source="storage" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" edge="1" parent="1" source="storage" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;" target="loans">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" edge="1" parent="1" source="notes" style="endArrow=block;html=1;strokeColor=#334155;strokeWidth=2;dashed=1;" target="storage">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="240" />
+              <mxPoint x="890" y="240" />
+              <mxPoint x="720" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
