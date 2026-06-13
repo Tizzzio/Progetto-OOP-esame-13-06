@@ -15,7 +15,7 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 
-// Persistenza su file di testo: semplice, zero dipendenze, adatto a demo/didattica.
+// Persistenza su file di testo.
 // Usa Base64+pipe per proteggere i separatori dai caratteri speciali nei campi.
 public final class FileLibraryStorage {
 
