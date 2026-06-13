@@ -6,6 +6,12 @@ import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Repository per gli utenti. API minimale per le operazioni necessarie al servizio.
+ *
+ * Ritorna `Optional` per trovare utenti in modo sicuro. `replaceAll` è utilizzato
+ * al caricamento dei dati dalla persistenza e `clear` nei test.
+ */
 public interface UserRepository {
 
     void save(User user);

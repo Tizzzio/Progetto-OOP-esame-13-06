@@ -15,12 +15,15 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 
+// Persistenza su file di testo: semplice, zero dipendenze, adatto a demo/didattica.
+// Usa Base64+pipe per proteggere i separatori dai caratteri speciali nei campi.
 public final class FileLibraryStorage {
 
     private static final String BOOKS_FILE = "books.txt";
     private static final String USERS_FILE = "users.txt";
     private static final String LOANS_FILE = "loans.txt";
 
+    // Base directory (es. Path.of("data")). Alternativa: risorse classpath o DB.
     private final Path baseDirectory;
 
     public FileLibraryStorage(Path baseDirectory) {
@@ -130,6 +133,7 @@ public final class FileLibraryStorage {
     }
 
     private static String[] split(String line, int expectedParts) {
+        // Il limite -1 mantiene i token vuoti finali (importante per returnedAt vuoto)
         String[] rawParts = line.split("\\|", -1);
         if (rawParts.length != expectedParts) {
             throw new LibraryException("Dato corrotto nel file di storage");

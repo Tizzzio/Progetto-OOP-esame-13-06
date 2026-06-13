@@ -23,6 +23,8 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+// Service di dominio: orchestration tra repository, factory e storage.
+// Riceve dipendenze via constructor injection per testabilità (DI esplicita).
 public final class LibraryService {
 
     private static final int STANDARD_LOAN_DAYS = 30;
@@ -33,6 +35,7 @@ public final class LibraryService {
     private final LibraryFactory factory;
     private final FileLibraryStorage storage;
     private final CatalogCategory rootCatalog;
+    // LinkedHashMap mantiene l'ordine di inserimento per un output prevedibile
     private final Map<String, CatalogCategory> categoriesByPath = new LinkedHashMap<>();
 
     public LibraryService(BookRepository bookRepository,

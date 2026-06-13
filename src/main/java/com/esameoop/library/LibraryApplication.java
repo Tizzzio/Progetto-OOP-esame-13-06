@@ -27,6 +27,8 @@ public final class LibraryApplication {
     }
 
     public static void main(String[] args) {
+        // Entry point CLI: usa `data/` come working directory per i file di storage.
+        // Nota: se si esegue il JAR da un'altra cartella, assicurarsi che `data/` esista.
         var storage = new FileLibraryStorage(Path.of("data"));
         var service = new LibraryService(
                 new InMemoryBookRepository(),

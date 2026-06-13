@@ -4,6 +4,9 @@ import com.esameoop.library.exception.ValidationException;
 
 import java.time.LocalDate;
 
+// Prestito: non è un `record` perché ha stato mutabile (`returnedAt` cambia alla restituzione).
+// Alternativa immutabile: creare una nuova istanza Loan alla restituzione (stile functional),
+// ma qui si preferisce mutabilità locale per semplicità.
 public final class Loan {
 
     private final String id;
@@ -11,6 +14,7 @@ public final class Loan {
     private final String userId;
     private final LocalDate borrowedAt;
     private final LocalDate dueAt;
+    // Campo mutabile: null se non restituito
     private LocalDate returnedAt;
 
     public Loan(String id, String bookId, String userId, LocalDate borrowedAt, LocalDate dueAt) {
@@ -64,6 +68,7 @@ public final class Loan {
     }
 
     public void markReturned(LocalDate returnedAt) {
+        // Protegge da doppia restituzione (domain guard)
         if (!isOpen()) {
             throw new ValidationException("Prestito già chiuso");
         }

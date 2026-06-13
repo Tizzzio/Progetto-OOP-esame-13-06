@@ -8,8 +8,11 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
+// Repository in-memory per Loan: ricerca `findOpenByBookId` filtra su `isOpen()`
+// Alternativa: query diretta su DB se la persistenza diventasse relazionale.
 public final class InMemoryLoanRepository implements LoanRepository {
 
+    // Mantiene ordine inserimento; sufficiente per demo/test
     private final Map<String, Loan> loansById = new LinkedHashMap<>();
 
     @Override

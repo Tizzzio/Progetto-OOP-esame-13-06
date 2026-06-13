@@ -9,9 +9,14 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.NoSuchElementException;
 
+// Lookahead iterator per il Composite: usa uno stack di `Iterator` (ArrayDeque)
+// invece di java.util.Stack. Questo permette di riprendere l'attraversamento
+// esattamente dove si era fermato in ogni livello.
 public final class CatalogIterator implements Iterator<Book> {
 
+    // ArrayDeque è preferito rispetto a Stack (più veloce, non sincronizzato)
     private final Deque<Iterator<CatalogComponent>> stack = new ArrayDeque<>();
+    // Campo di lookahead: prossimo Book pronto per `next()`
     private Book nextBook;
 
     public CatalogIterator(CatalogComponent root) {
@@ -47,6 +52,7 @@ public final class CatalogIterator implements Iterator<Book> {
                         return;
                     }
                 } else {
+                    // Se è una categoria, entra nel livello inferiore
                     stack.push(component.getChildren().iterator());
                 }
             } else {

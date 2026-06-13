@@ -8,8 +8,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
+// Repository in-memory per User; semplice e test-friendly.
 public final class InMemoryUserRepository implements UserRepository {
 
+    // LinkedHashMap per mantenere ordine di inserimento
     private final Map<String, User> usersById = new LinkedHashMap<>();
 
     @Override

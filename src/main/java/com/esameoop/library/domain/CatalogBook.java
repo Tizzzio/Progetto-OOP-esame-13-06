@@ -2,6 +2,9 @@ package com.esameoop.library.domain;
 
 import java.util.List;
 
+// Foglia del Composite: rappresenta un singolo Book nella gerarchia del catalogo.
+// Non ha figli né operazioni di modifica sui figli; l'interfaccia fornisce
+// implementazioni default per i metodi che non sono rilevanti.
 public final class CatalogBook implements CatalogComponent {
 
     private final Book book;

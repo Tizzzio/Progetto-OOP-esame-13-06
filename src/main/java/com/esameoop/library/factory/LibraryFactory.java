@@ -9,6 +9,8 @@ import com.esameoop.library.domain.User;
 import java.time.LocalDate;
 import java.util.UUID;
 
+// Factory: responsabilità unica di creare oggetti del dominio (separazione delle responsabilità).
+// Usa UUID per gli id: semplice, distribuito e non richiede contatori centralizzati.
 public final class LibraryFactory {
 
     public Book createBook(String title, String author, String isbn, String category) {
@@ -19,6 +21,7 @@ public final class LibraryFactory {
         return new User(UUID.randomUUID().toString(), name, email);
     }
 
+    // Calcola dueAt qui: la factory costruisce l'oggetto, le regole di business restano nel service
     public Loan createLoan(Book book, User user, int durationDays) {
         LocalDate today = LocalDate.now();
         return new Loan(UUID.randomUUID().toString(), book.id(), user.id(), today, today.plusDays(durationDays));

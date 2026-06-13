@@ -8,9 +8,11 @@ public final class KeywordBookSearchStrategy implements BookSearchStrategy {
     private final String keyword;
 
     public KeywordBookSearchStrategy(String keyword) {
+        // Validazione minima per evitare strategie inutili
         if (keyword == null || keyword.trim().isEmpty()) {
             throw new ValidationException("Keyword di ricerca obbligatoria");
         }
+        // Normalizziamo in lower-case per ricerche case-insensitive
         this.keyword = keyword.trim().toLowerCase();
     }
 
